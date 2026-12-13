@@ -1,0 +1,18 @@
+{
+  "name": "yuketang-course-player",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local Playwright controller for the YuKeTang desktop video player",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node runner.cjs --auto",
+    "inspect": "node connect.cjs",
+    "check": "node --check runner.cjs && node --check controls.cjs && node --check connect.cjs",
+    "test": "node --test test/*.test.cjs"
+  },
+  "dependencies": {
+    "playwright-core": "1.66.0"
+  }
+}
